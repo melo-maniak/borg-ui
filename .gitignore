@@ -1,0 +1,10 @@
+__pycache__/
+*.py[oc]
+.venv/
+*.bak*
+*.log
+# your own data - never uploaded
+/config.json
+/context/
+/voices/
+/tools/

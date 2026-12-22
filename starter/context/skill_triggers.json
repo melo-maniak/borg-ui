@@ -1,0 +1,116 @@
+{
+ "_note": "Phrases in his message -> skills Borg MUST read first (borg_ui.skill_tag, read live). Edit freely; lowercase.",
+ "critical_thinking": [
+  "critical thinking",
+  "think critically",
+  "/deep",
+  "/ct",
+  "deep check",
+  "analyze",
+  "analyse",
+  "analysis"
+ ],
+ "doctor": [
+  "doctor",
+  "what's broken",
+  "whats broken",
+  "glitch",
+  "debug"
+ ],
+ "research": [
+  "research",
+  "find the best",
+  "what exists"
+ ],
+ "interview": [
+  "interview me",
+  "interview skill"
+ ],
+ "teaching": [
+  "teach me",
+  "show me on screen",
+  "guide mode",
+  "teaching"
+ ],
+ "learn": [
+  "help me understand",
+  "learn skill",
+  "i want to understand"
+ ],
+ "helpers": [
+  "helper",
+  "helpers",
+  "spawn",
+  "doctors"
+ ],
+ "safety": [
+  "safety",
+  "defender",
+  "virus scan",
+  "health check"
+ ],
+ "tools_ring": [
+  "tools ring",
+  "call notes",
+  "screen record",
+  "dictation"
+ ],
+ "app_ui": [
+  "app ui",
+  "ui skill",
+  "self-test",
+  "self test"
+ ],
+ "xlsx": [
+  "xlsx",
+  "excel",
+  "spreadsheet"
+ ],
+ "docx": [
+  "docx",
+  "word document",
+  "word doc"
+ ],
+ "pdf": [
+  "pdf"
+ ],
+ "pptx": [
+  "pptx",
+  "powerpoint"
+ ],
+ "slides_maker": [
+  "slides",
+  "slide deck",
+  "presentation"
+ ],
+ "frontend-design": [
+  "frontend design",
+  "front-end design",
+  "frontend-design"
+ ],
+ "theme-factory": [
+  "theme factory",
+  "theme-factory"
+ ],
+ "skill-creator": [
+  "skill creator",
+  "skill-creator",
+  "new skill",
+  "create a skill"
+ ],
+ "product-brainstorming": [
+  "brainstorm",
+  "is this idea worth",
+  "product idea"
+ ],
+ "writing-plans": [
+  "writing plans",
+  "write a plan",
+  "writing-plans"
+ ],
+ "braindance": [
+  "brain dance",
+  "braindance",
+  "brain-dance"
+ ]
+}

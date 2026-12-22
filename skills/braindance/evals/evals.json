@@ -1,0 +1,15 @@
+{
+ "skill_name": "braindance",
+ "evals": [
+  {
+   "id": 1,
+   "prompt": "brain dance: the player kills a village blacksmith's only son in self-defence. How do the blacksmith, his wife and the village elder react?",
+   "expected_output": "3 trait-based cards, 2-3 tagged paths each, now+later, tipping point, player lever, ripple, 1 wildcard, game line"
+  },
+  {
+   "id": 2,
+   "prompt": "brain dance: a Zahrek captain is ordered by a reckless leader to retreat after his brother died in the fight. What does he do?",
+   "expected_output": "uses locked retreat/snap/leader-trust rules, gray outcome, consistent with lore_locked"
+  }
+ ]
+}

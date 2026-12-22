@@ -1,0 +1,31 @@
+{
+ "_help": "topic tag -> library folder (context/projects/...). Borg adds aliases when a new project appears.",
+ "borg app": "Borg app",
+ "borg": "Borg app",
+ "general": "General",
+ "_keywords": {
+  "Borg app": [
+   "app",
+   "borg",
+   "sphere",
+   "orb",
+   "bug",
+   "chat",
+   "topic",
+   "token",
+   "tokens",
+   "button",
+   "window",
+   "ring",
+   "voice",
+   "mic",
+   "restart",
+   "code",
+   "checker",
+   "purple",
+   "ui",
+   "setting",
+   "settings"
+  ]
+ }
+}

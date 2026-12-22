@@ -1,0 +1,16 @@
+[
+ {"name": "critical thinking", "when_msg": "critical thinking|/ct\\b|/deep\\b",
+  "need": [{"label": "skill read", "rx": "critical_thinking[\\\\/]+SKILL\\.md"},
+           {"label": "deep.md read", "rx": "deep\\.md", "only_msg": "critical thinking|/ct\\b|/deep\\b"}]},
+ {"name": "app change", "when_code_changed": true,
+  "need": [{"label": "backup (.bak)", "rx": "\\.bak"},
+           {"label": "compile test", "rx": "py_compile"},
+           {"label": "restart", "rx": "restart_bg"}]},
+ {"name": "doctor", "when_msg": "\\b(bug|broken|glitch|doctor)\\b",
+  "need": [{"label": "doctor skill read", "rx": "doctor[\\\\/]+SKILL\\.md"},
+           {"label": "log or test checked", "rx": "hotkey\\.log|py_compile|test"}]},
+ {"name": "research", "when_msg": "research|find the best|look (it )?up|online|github|hugging ?face",
+  "need": [{"label": "web search", "rx": "web_search|Invoke-WebRequest|Invoke-RestMethod"}]},
+ {"name": "safety", "when_msg": "\\b(download|virus|defender|malware)\\b|scan (it|the|this|my)",
+  "need": [{"label": "Defender scan", "rx": "MpCmdRun|Start-MpScan"}]}
+]
