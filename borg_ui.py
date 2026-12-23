@@ -4017,8 +4017,8 @@ class BorgApp:
         try:
             from acp_client import BORG
             r = subprocess.run([BORG, "accounts", "--json"], capture_output=True, timeout=30, creationflags=0x08000000)
-            d = json.loads(r.stdout.decode("utf-8", "replace"))
-            cl = next(p for p in d if p["provider"] == "claude")
+            d = json.loads(r.stdout.decode("utf-8", "replace")); d = d.get("lanes", []) if isinstance(d, dict) else d   # Borg 0.28+: {"lanes": [...]}
+            cl = next(p for p in d if (p.get("provider") or p.get("lane")) == "claude")
             acc = next((a for a in cl["accounts"] if a.get("active")), cl["accounts"][0])
             out = []; self.usage_small = ""
             for w in (acc.get("usage") or {}).get("windows", []):

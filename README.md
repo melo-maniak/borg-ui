@@ -15,7 +15,7 @@ press the **Copilot key** (or click the sphere), talk, and Borg answers out loud
 
 ## You need
 - Windows 10/11 (Copilot key optional - without one, click the sphere or run `borg_launch.pyw --icon`)
-- [Borg Agent](https://github.com/borg-ml/agent) 0.28+ installed and logged in (Claude subscription)
+- [Borg Agent](https://github.com/borg-ml/agent) 0.28.7+ installed (first release with the Windows DNS + drive-path fixes; tested on 0.28.9) and logged in (Claude subscription)
 - ~1.5 GB free disk (Python libraries + local voice)
 
 ## Install
