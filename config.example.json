@@ -1,7 +1,7 @@
 {
  "voice": "en-GB-RyanNeural",
  "rate": "+0%",
- "mute": true,
+ "mute": false,
  "transcribe_wait": 3.0,
  "auto_send": true,
  "return_to_previous_window": true,
@@ -27,7 +27,7 @@
  "show_code": true,
  "tool_color": "#c9d1d9",
  "user_color": "#1e90ff",
- "text_only": true,
+ "text_only": false,
  "button_style": "naked",
  "coach_enabled": false,
  "worker_style": "comets",
